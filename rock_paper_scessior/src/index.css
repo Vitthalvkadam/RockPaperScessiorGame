@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Color Palette - Light Mode */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  
+  --border-color: rgba(226, 232, 240, 0.8);
+  --card-bg: rgba(255, 255, 255, 0.75);
+  --card-border: rgba(255, 255, 255, 0.6);
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.04);
+  --glow-shadow: 0 0 20px rgba(124, 58, 237, 0.15);
+
+  /* Choice specific themes (Gradients & Colors) */
+  --rock-color: #f97316;
+  --rock-gradient: linear-gradient(135deg, #ff7e40 0%, #f97316 100%);
+  --rock-glow: rgba(249, 115, 22, 0.35);
+
+  --paper-color: #06b6d4;
+  --paper-gradient: linear-gradient(135deg, #22d3ee 0%, #06b6d4 100%);
+  --paper-glow: rgba(6, 182, 212, 0.35);
+
+  --scissors-color: #8b5cf6;
+  --scissors-gradient: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%);
+  --scissors-glow: rgba(139, 92, 246, 0.35);
+
+  --win-color: #10b981;
+  --win-gradient: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+  --win-glow: rgba(16, 185, 129, 0.25);
+
+  --lose-color: #f43f5e;
+  --lose-gradient: linear-gradient(135deg, #fb7185 0%, #f43f5e 100%);
+  --lose-glow: rgba(244, 63, 94, 0.25);
+
+  --draw-color: #64748b;
+  --draw-gradient: linear-gradient(135deg, #94a3b8 0%, #64748b 100%);
+  --draw-glow: rgba(100, 116, 139, 0.25);
+
+  /* Fonts & Typo */
+  --sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  
+  font: 16px/150% var(--sans);
+  letter-spacing: -0.01em;
+  color-scheme: light dark;
+  color: var(--text-secondary);
+  background: radial-gradient(circle at top left, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Color Palette - Dark Mode */
+    --bg-primary: #090d16;
+    --bg-secondary: #0f172a;
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-muted: #64748b;
+
+    --border-color: rgba(51, 65, 85, 0.5);
+    --card-bg: rgba(15, 23, 42, 0.6);
+    --card-border: rgba(255, 255, 255, 0.05);
+    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    --glow-shadow: 0 0 25px rgba(139, 92, 246, 0.25);
+
+    --rock-color: #fb923c;
+    --rock-gradient: linear-gradient(135deg, #fb923c 0%, #ea580c 100%);
+    --rock-glow: rgba(251, 146, 60, 0.3);
+
+    --paper-color: #22d3ee;
+    --paper-gradient: linear-gradient(135deg, #22d3ee 0%, #0891b2 100%);
+    --paper-glow: rgba(34, 211, 238, 0.3);
+
+    --scissors-color: #a78bfa;
+    --scissors-gradient: linear-gradient(135deg, #a78bfa 0%, #7c3aed 100%);
+    --scissors-glow: rgba(167, 139, 250, 0.3);
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Custom Scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
